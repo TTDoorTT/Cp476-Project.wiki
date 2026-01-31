@@ -3,6 +3,8 @@
 **Date:** January 23, 2026  
 **Platform:** Discord (Voice)
 
+**Length:** 6:00 PM - 6:23 PM
+
 ---
 
 ## Outcomes
