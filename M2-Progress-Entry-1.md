@@ -1,5 +1,3 @@
-# M2 Progress Entry 1
-
 **Date:** Feb 6  
 **Sprint Window:** Feb 6 → Feb 13  
 **Focus:** Project setup + workflow + M2 kickoff
