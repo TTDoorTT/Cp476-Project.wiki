@@ -26,7 +26,7 @@
 ---
 
 ## Final Week Plan (Feb 20 → Feb 27)
-- still need to do: 03, 04, 07, 09, 13, 16, 22
+- still need to do: 03, 04, 07 (placeholder), 09 (optional), 13 (optional), 16, 22
 - **Submission packaging (must-do)**
   - #23 README final pass + **add contributions summary**
   - DB design package PDF (ER + schema + assumptions) 
