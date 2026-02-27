@@ -18,13 +18,13 @@
 
 ## Decisions
 - Finalized DB entities + relationships: **Users, Topics, Posts**
-- Confirmed schema approach for deletes: **(Cascade / Soft-delete)** — final decision
+- Confirmed schema approach for deletes: **(Cascade / Soft-delete)** — final decision: Hybrid (schema has deleted_at, M2 uses hard delete + cascade)
 
 ---
 
 ## Progress Review
 - **Completed (Done):**
-  - 01, 02, 05, 06, 08, 10, 11
+  - 01, 02, 05, 06, 08, 10
 ---
 
 ## M2 Work Plan (Week 2: Feb 13 → Feb 20)
