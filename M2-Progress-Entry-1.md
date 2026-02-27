@@ -1,5 +1,5 @@
 **Date:** Feb 6  
-**Sprint Window:** Feb 6 → Feb 13  
+**Sprint Window:** Feb 6 → Feb 7  
 **Focus:** Project setup + workflow + M2 kickoff
 
 ---
