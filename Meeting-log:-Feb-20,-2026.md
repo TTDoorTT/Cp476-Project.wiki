@@ -26,10 +26,11 @@
 ---
 
 ## Final Week Plan (Feb 20 → Feb 27)
+- still need to do: 03, 04, 07, 09, 13, 16, 22
 - **Submission packaging (must-do)**
   - #23 README final pass + **add contributions summary**
-  - DB design package PDF (ER + schema + assumptions) *(create task if not already tracked)*
-  - Add 2 M2 progress entries in wiki *(create task if not already tracked)*
+  - DB design package PDF (ER + schema + assumptions) 
+  - Add 2 M2 progress entries in wiki 
   - Ensure Kanban shows real movement: Backlog → Ready → In Progress → In Review → Done
 - **Stabilization**
   - Fix any “can’t run” issues first (startup blockers are P0)
