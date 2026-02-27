@@ -8,9 +8,10 @@
 
 ## Outcomes
 - Verified baseline runs:
-  - Frontend starts locally: **(yes / no)**
-  - Backend starts locally: **(yes / no)**
-- ER diagram status: **(draft / final)**
+  - Frontend: **multi-page HTML**
+  - Backend: **Node + Express**
+  - DB: **DB deletion: Hybrid (schema has deleted_at, M2 uses hard delete + cascade)**
+- ER diagram status: **draft**
 - Confirmed Week 2 goal: DB schema runnable + backend DB connection + remaining UI shells
 
 ---
@@ -23,12 +24,7 @@
 
 ## Progress Review
 - **Completed (Done):**
-  - (list issue numbers moved to Done)
-- **In Review:**
-  - (list PRs/issues in review)
-- **Blockers:**
-  - (list blockers + owner + dependency issue)
-
+  - 01, 02, 05, 06, 08, 10, 11
 ---
 
 ## M2 Work Plan (Week 2: Feb 13 → Feb 20)
