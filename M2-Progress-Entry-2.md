@@ -1,7 +1,7 @@
 # M2 Progress Entry 2
 
 **Date:** feb 13 
-**Sprint Window:** Feb 13 → Feb 20
+**Sprint Window:** Feb 13 → Feb 20 
 **Focus:** DB package + runnable skeletons + UI shells (M2 completion)
 
 ---
