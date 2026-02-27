@@ -14,8 +14,8 @@
 ---
 
 ## Decisions
-- Backend stack chosen: **(Node / PHP)** — final decision
-- DB delete behavior: **(Cascade / Soft-delete)** — final decision or “pending #12”
+- Backend stack chosen: **Node**
+- DB delete behavior: **(Cascade / Soft-delete)** — (For M2 we will use hard delete (cascade) to keep schema simple; for M3 we may upgrade to soft delete if time permits.)
 - Work policy reaffirmed:
   - Pull requests must be reviewed by a group member **other than the author** before merging to `main`
   - GitHub Issues are the only Kanban cards (no freeform notes)
