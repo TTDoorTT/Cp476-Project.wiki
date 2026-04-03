@@ -2,7 +2,7 @@
 
 **Date:** April 2, 2026  
 **Platform:** Discord (Voice)  
-**Length:** ____ PM – ____ PM  
+**Length:** 9:00 PM – 9:20 PM  
 
 ---
 
