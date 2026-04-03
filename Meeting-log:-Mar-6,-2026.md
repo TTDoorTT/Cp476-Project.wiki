@@ -1,35 +1,44 @@
-# Meeting Log — M3 Kickoff & Architecture Alignment
+# Meeting Log — Mar 6, 2026 — M3 Kickoff & Architecture Alignment
 
 **Date:** March 6, 2026  
 **Platform:** Discord (Voice)  
-**Length:** 9:00 PM – 9:30 PM  
+**Length:** 9:00 PM – 9:20 PM  
 
 ---
 
 ## Outcomes
-- Confirmed **Milestone 3 scope**: fully working forum (auth + topics + replies) with permissions.
-- Confirmed tech stack is allowed and selected:
-  - **Backend:** Node.js + Express
-  - **Frontend:** **React** (Vite)
-  - **DB:** MySQL (Docker)
-- Identified key integration risks early (CORS, sessions, cookie-based auth across ports).
-- Agreed to prioritize an **end-to-end vertical slice** before UI polish.
+- Confirmed **Milestone 3 scope**: fully working forum with authentication + Topics/Replies CRUD + permissions.
+- Confirmed toolchain and local environment:
+  - Backend: Node.js + Express
+  - Frontend: React (Vite)
+  - DB: MySQL (Docker)
+- Identified integration requirements early:
+  - CORS configuration for React (`http://localhost:5173`) to call backend (`http://localhost:3000`)
+  - Session/cookie-based auth flow for browser requests
+- Agreed to prioritize a **vertical slice** (end-to-end workflow) before UI polish.
 
 ---
 
 ## Decisions
-- **React will be implemented early** in M3 (foundation first) to avoid rework.
-- **Roles:** use `users.role` with Option B (role-based access).
-- Use **session cookies** for auth (not JWT) to keep implementation simple.
-- Frontend will use **conditional rendering** for admin/owner actions, but backend remains source of truth for authorization.
+- **React will be implemented early** in M3 (foundation first) to avoid rework later.
+- **Auth approach:** session-based cookies (not JWT).
+- **Roles approach:** Option B (role field in users) will be used for admin vs normal user flows.
+- **Deletion approach (M3):** adopt soft-delete behavior (`deleted_at`) and filter deleted records in read endpoints.
+
+---
+
+## M3 Plan (Immediate)
+- Implement React foundation:
+  - Initialize `/frontend` React app + routing skeleton
+- Implement backend integration support:
+  - Enable CORS + sessions
+- Start auth endpoints:
+  - Register/Login/Logout + `/auth/me`
+  - Add auth middleware for protected routes
 
 ---
 
 ## Next Steps
-- Implement React foundation:
-  - Initialize React app and routing skeleton
-- Implement backend integration setup:
-  - Enable CORS + sessions for React→API calls
-- Start Auth endpoints:
-  - Register/Login/Logout + `/auth/me`
-- Update Kanban with new M3 issues and move the first tasks to **Ready**
+- Create/confirm M3 issues on Kanban and move first set to **Ready**
+- Start implementation in order: React foundation → CORS/sessions → Auth endpoints
+- Continue weekly Friday meeting logs in Wiki
