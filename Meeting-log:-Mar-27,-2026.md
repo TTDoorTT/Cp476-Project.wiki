@@ -2,7 +2,7 @@
 
 **Date:** March 27, 2026  
 **Platform:** Discord (Voice)  
-**Length:** ____ PM – ____ PM  
+**Length:** 9:00 PM – 9:30 PM  
 
 ---
 
