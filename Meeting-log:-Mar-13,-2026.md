@@ -1,36 +1,44 @@
-# Meeting Log — M3 Auth Completion & Session Integration
+# Meeting Log — Mar 13, 2026 — Auth + Sessions Integrated
 
 **Date:** March 13, 2026  
 **Platform:** Discord (Voice)  
-**Length:** 9:00 PM – 9:30 PM  
+**Length:** 9:00 PM – 9:20 PM  
 
 ---
 
 ## Outcomes
-- Completed/validated React foundation and routing setup.
-- Backend configured for frontend integration:
+- Completed React foundation and routing skeleton (Login/Topics/Detail/Create routes).
+- Enabled backend integration for React:
   - CORS configured for `http://localhost:5173`
-  - Sessions validated using a session test endpoint/curl cookie jar
-- Auth implemented end-to-end:
+  - Session cookies validated (cookie persisted across requests)
+- Implemented core authentication endpoints:
   - Register
-  - Login (session-based)
+  - Login + `/auth/me`
   - Logout
-  - `/auth/me`
-  - `requireAuth` middleware validated
+  - `requireAuth` middleware validated with protected endpoint test
 
 ---
 
 ## Decisions
-- **Roles field:** `ENUM('user','admin')` with default `user`.
-- **Admin permissions:** admin can manage any topic/reply (bypass owner checks).
-- Confirmed **soft delete will be used** (`deleted_at`) and filtered in reads.
+- **Roles field:** `users.role` will be `ENUM('user','admin')` with default `user`.
+- **Admin behavior:** admin will have bypass permissions for managing content (owner/admin rule).
+- **Soft-delete approach:** reads will filter `deleted_at IS NULL` starting now (M3).
+
+---
+
+## M3 Tasks Progress Summary
+- **Completed for M3 (Done / In Review):**
+  - #45 React init + #46 routing skeleton
+  - #47 CORS + sessions
+  - #48 Register (role ready) + #49 Login + `/auth/me`
+  - #50 Logout + #51 auth middleware
 
 ---
 
 ## Next Steps
-- Implement Topics API:
-  - List topics (public, filters soft delete)
-  - Topic detail (public, filters soft delete)
-  - Create topic (requires auth)
-- Begin React integration for topics list/detail to prove end-to-end
-- Add migration file for role column so teammates can reproduce schema changes
+- Implement Topics API next:
+  - List topics (public)
+  - Topic detail (public)
+  - Create topic (protected)
+- Begin React integration for Topics list/detail to validate end-to-end workflow
+- Ensure role column change is reproducible (migration file committed)
