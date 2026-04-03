@@ -1,4 +1,4 @@
-# Meeting Log — M3 Topics/Replies CRUD + Permissions
+# Meeting Log — Mar 20, 2026 — Topics/Replies CRUD + Authorization
 
 **Date:** March 20, 2026  
 **Platform:** Discord (Voice)  
@@ -7,38 +7,43 @@
 ---
 
 ## Outcomes
-- Topics API completed and tested:
-  - Create/List/Detail working
-  - Update/Delete implemented with **owner/admin** checks
-  - Delete implemented as **soft delete**
-- Replies API completed and tested:
-  - Create/List working
-  - Update/Delete implemented with **owner/admin** checks
-  - Delete implemented as **soft delete**
-- React integration progressed:
-  - Topics list loads from backend
-  - Topic detail loads topic + replies from backend
-  - Posting replies works with browser session cookies
-  - Creating topics works from React UI
+- Implemented Topics endpoints and verified via curl:
+  - Create/List/Detail
+  - Update/Delete with owner/admin permissions
+  - Soft delete applied via `deleted_at`
+- Implemented Replies endpoints and verified via curl:
+  - Create/List
+  - Update/Delete with owner/admin permissions
+  - Soft delete applied via `deleted_at`
+- React integration achieved a working vertical slice:
+  - Login works in browser (session cookies)
+  - Topics list + topic detail load from backend
+  - Create topic works and redirects to detail
+  - Post reply works and refreshes UI
 
 ---
 
 ## Decisions
-- Soft delete behavior confirmed:
-  - All list/detail endpoints filter `deleted_at IS NULL`
+- **Soft delete behavior confirmed:**
   - Deleted topics are not accessible (404)
-  - Replies list checks that the topic is not deleted
-- Frontend UX decision:
-  - On delete, **remove immediately** (no “deleted placeholder” UI)
+  - Deleted content is excluded from list endpoints
+  - Replies list verifies the topic is not deleted
+- **Frontend delete UX:** remove deleted items immediately (no placeholder “deleted” rendering).
+
+---
+
+## M3 Tasks Progress Summary
+- **Completed for M3 (Done / In Review):**
+  - Auth block: #48–#51
+  - Topics block: #54–#58
+  - Replies block: #63–#66
+  - React integration: #52/#53, #59, #60, #61, #67
 
 ---
 
 ## Next Steps
-- Finish React UI wiring for edit/delete:
+- Finish React UI for edit/delete:
   - Topic edit/delete buttons (owner/admin)
   - Reply edit/delete buttons (owner/admin)
-- Prepare final grading artifacts:
-  - Testing report
-  - Demo script
-  - Known limitations
-- Update Kanban with PR links and mark completed issues as Done
+- Prepare documentation artifacts (testing report, demo script, known limitations)
+- Update Kanban issues with PR links and move completed tasks to Done
