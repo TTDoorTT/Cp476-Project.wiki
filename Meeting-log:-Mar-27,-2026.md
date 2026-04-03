@@ -1,18 +1,18 @@
-# Meeting Log — M3 Closure, Docs, and Submission Readiness
+# Meeting Log — Mar 27, 2026 — M3 UI Completion + Submission Readiness
 
 **Date:** March 27, 2026  
 **Platform:** Discord (Voice)  
-**Length:** 9:00 PM – 9:30 PM  
+**Length:** 9:00 PM – 9:20 PM  
 
 ---
 
 ## Outcomes
-- React UI completed for owner/admin edit/delete:
-  - Topics: edit + soft delete in UI, backend enforced
-  - Replies: edit + soft delete in UI, backend enforced
-- Verified full end-to-end workflow works in browser:
+- Completed React UI wiring for owner/admin edit/delete:
+  - Topics: edit + delete (soft delete) via UI
+  - Replies: edit + delete (soft delete) via UI
+- Verified end-to-end functionality in browser:
   - Login → create topic → view topic → post reply → edit/delete topic/reply
-- Prepared documentation artifacts for submission:
+- Generated M3 documentation artifacts:
   - Testing Report (doc)
   - Demo Script (doc)
   - Known Limitations (doc)
@@ -20,19 +20,27 @@
 ---
 
 ## Decisions
-- Admin user setup for demo/testing:
-  - Use DB update to promote a user (`role='admin'`) instead of building an admin endpoint.
-- Finalize scope as “complete” once:
-  - PRs merged
-  - Kanban reflects issue movement
+- **Admin demo/testing method:** promote a user to admin via DB update (no admin endpoint).
+- **Final submission readiness criteria:**
+  - All PRs merged to `main`
+  - Kanban reflects movement with PR links in issues
   - Docs committed under `/docs`
-  - Wiki logs updated
+  - Wiki meeting logs up to date
+
+---
+
+## M3 Tasks Closure Summary
+- **Completed for M3 (Done / In Review):**
+  - #45–#47 (React + integration plumbing)
+  - #48–#51 (auth endpoints + middleware)
+  - #54–#58 (topics CRUD + permissions)
+  - #63–#66 (replies CRUD + permissions)
+  - #52/#53, #59–#62, #67–#68 (React integration + UI edit/delete)
 
 ---
 
 ## Next Steps
-- Commit docs under `/docs` and open/merge PR
-- Run a final manual test pass and mark Pass/Fail in testing report
-- Update Kanban: ensure all implemented M3 issues are moved to Done with PR links
-- Optional: create a 2nd user to demonstrate non-owner gets 403 on edit/delete
-- Final submission packaging (tag/release or final commit reference)
+- Add generated docs into repo `/docs` and open/merge PR
+- Run final manual test pass and fill Pass/Fail in Testing Report
+- Ensure Kanban: move completed issues to Done with PR evidence
+- Optional: create 2nd user to demonstrate non-owner gets 403 on edit/delete (extra evidence)
